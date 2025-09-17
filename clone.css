@@ -1,0 +1,475 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+    background-color:rgb(245, 217, 193);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    /* width:80%; */
+    margin: auto;
+    background-color:lightpink;
+    padding:15px;
+}
+.logo{
+    margin-left:50px;
+    font-size:20px;
+}
+.nav-links a:hover{
+    color:white;
+}
+.nav-links li{
+    display: inline-block;
+}
+.nav-links i{
+    display:none;
+}
+.nav-links a{
+    text-decoration: none;
+    padding:0 16px;
+    color:black;
+    font-size:20px;
+    text-align: center;
+} 
+.heading{
+   display: flex;
+   gap:50px;
+   /* animation:head 1.5s ease-in-out; */
+}
+/* @keyframes head{
+    0%{
+       transform:translateY(-50px); opacity:0;
+    }
+    100%{
+        transform:translateY(0); opacity:1;
+    }
+} */
+img{
+    height:400px ;
+    margin: auto;
+    margin-top:50px;
+ }
+.head{
+    text-align: center;
+    margin-top:150px;
+    margin-left:200px;
+    line-height:50px;
+    /* margin: auto; */
+}
+@media(max-width:991px){
+    .heading{
+        display: flex;
+        flex-direction: column;
+    }
+    .head{
+        margin: auto;
+        margin-top:50px;
+    }
+    .card{
+        text-align: center;
+        margin: auto;
+    }
+    .box2{
+        margin: auto;
+        text-align: center;
+    }
+    .men{
+        display: flex;
+        flex-direction: column;
+    }
+    .col{
+        margin: auto;
+        text-align: center;
+        margin-top:50px;
+    }
+    .women{
+        display: flex;
+        flex-direction: column;
+    }
+    .images{
+        margin: auto;
+    }
+    .ime{
+        margin: auto;
+        text-align: center;
+        /* margin-left:350px; */
+    }
+    .nav-links a{
+        display:none;
+    }
+    .nav-links i{
+        display: block;
+        font-size:25px;
+        text-align: center;
+        margin-left:-50px;
+        margin-top:-15px;
+    }
+    .logo{
+        text-align: center;
+    }
+}
+.btn{
+     animation:bounce 1.2s ease-in-out infinite; 
+}
+@keyframes bounce{
+    0%, 20%, 40%, 60%, 80%,100%{
+        transition-timing-function:ease-in-out;
+    }
+    0%{
+        transform:scale(0.8);
+        opacity:0;
+    }
+    60%{
+        transform:scale(1.1);
+        opacity:1;
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+.btn button{
+    height:40px;
+    width:100px;
+    border-radius:40px;
+    background-color:lightpink;
+    border:1px solid palevioletred;
+    font-size:1rem;
+}
+.btn button:hover{
+    color:white;
+}
+
+.about{
+   text-align: center;
+   margin-top:50px;
+}
+.card{
+    margin: auto;
+    /* width:80%; */
+}
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    /* margin:auto; */
+     margin: auto;
+    width:90%;
+}
+.image img{
+    border-radius:1rem;
+    height:350px;
+}
+.image img:hover{
+    transform: scale(1.1);
+}
+.content a{
+    text-decoration: none;
+    color:gray;
+    font-weight: 500;
+}
+.content{
+    margin-top:10px;
+    /* text-align: center; */
+}
+.outfit{
+    display:flex;
+    flex-wrap: wrap;
+    width:80%;
+    margin: auto;
+    gap:15px;
+}
+.image1 img{
+    border-radius:1rem;
+    height:350px;
+}
+.image1 img:hover{
+    transform: scale(1.1);
+}
+.content1{
+    margin-top:10px;
+    line-height:20px;
+    text-align: center;
+}
+.content1 span{
+    text-decoration:2px solid line-through;
+}
+.box1{
+    margin:auto;
+}
+.movie{
+    text-align: center;
+    margin-top:30px;
+}
+
+.category{
+    display: flex;
+    flex-wrap: wrap;
+    width:80%;
+   /* margin-top:20px; */
+   margin: auto;
+}
+.image3 img{
+    height:180px;
+    width:180px;
+    border-radius:50%;
+}
+.box2{
+    text-align: center;
+    margin: auto;
+}
+.dress{
+    margin-top:10px;
+}
+.by{
+    margin-top:20px;
+    text-align: center;
+}
+.header img{
+    height:300px;
+    width:300px;
+    margin-top:-1px;
+    margin: auto;
+}
+.customer{
+    text-align: center;
+    margin-top:20px;
+}
+.image4 img{
+    height:200px;
+    width:250px;
+}
+.map a{
+    text-decoration: none;
+    background-color:rgb(248, 139, 156);
+    height:100px;
+    width:100px;
+    font-size:20px;
+    padding:10px;
+    line-height:50px;
+    color:white;
+    text-align: center;
+}
+.section{
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+}
+.header{
+    margin: auto;
+}
+.boxsize{
+    text-align: center;
+}
+.boxsize button{
+    height:40px;
+    width:90px;
+    margin-top:35px;
+    text-align: center;
+    background-color:white;
+    border-radius:5px;
+    border:2px solid gray;
+}
+.footer{
+    text-transform: capitalize;
+    width:100%;
+    margin: auto;
+    background-color:black;
+    margin-top:20px;
+}
+.footer .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width:70%;
+    margin: auto;
+    color:white;
+    padding:15px 0;
+    text-align: center;
+}
+.box3 a{
+    display: block;
+    text-decoration: none;
+    margin-top:10px;
+    text-align: center;
+    color:white;
+}
+.box3 a:hover{
+    color:palevioletred;
+}
+.box3 .fa{
+    padding:10px;
+    margin-top:15px;
+}
+.box3 .fa:hover{
+    color:palevioletred;
+}
+
+
+.men{
+    display: flex;
+    /* flex-wrap: wrap;
+    margin: auto;
+    text-align: center; */
+    margin: auto;
+}
+img{
+    height:300px ;
+    margin: auto;
+    margin-top:50px;
+}
+.col{
+    margin: auto;
+    line-height:50px ;
+    text-align: center;
+}
+.button button{
+    text-align: center;
+    margin-top:20px;
+     height:40px;
+    width:100px;
+    background-color: black;
+    color:white;
+    border-radius:10px;
+}
+.col h2{
+    color: blue;
+}
+.essen{
+    text-align: center;
+    margin-top:40px;
+}
+.essen span{
+    color:gray;
+}
+.images img{
+     height:190px;
+     border-radius:5px;
+}
+.photo{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.content2{
+    text-align:center;
+    margin-top:5px;
+}
+.img img{
+    height:42px;
+}
+.follow{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    text-align: center;
+}
+.img .content3{
+    text-align: center;
+}
+.content3 span{
+    color:gray;
+}
+.formal_wear{
+    display: flex;
+    flex-wrap: wrap;
+    width:80%;
+    margin: auto;
+    justify-content: space-around;
+}
+.im img{
+    height:300px;
+    border-radius:10px;
+}
+.wear{
+    text-align: center;
+    margin-top:25px;
+}
+.content4{
+    text-align: center;
+    margin-top:15px;
+}
+.content4 span{
+    color:gray;
+    text-decoration: line-through;
+}
+.content5 span{
+    color:gray;
+    font-size:15px;
+}
+.content5{
+    text-align: center;
+    margin-top:15px;
+}
+.content5 .para{
+    color:red;
+    padding:15px;
+}
+.im img:hover{
+    transform: scale(1.1);
+}
+.women{
+    display:flex;
+    margin:auto;
+}
+.col1{
+     margin: auto;
+    line-height:50px ;
+    text-align: center;
+}
+.col1 h4{
+    border:1px solid black;
+    padding:0px 5px ;
+    background-color: brown;
+    color:white;
+}
+.col1 h2{
+    color:maroon;
+}
+.button1 button{
+    height:30px;
+    width:110px;
+    background-color:transparent;
+}
+.essential{
+    text-align: center;
+}
+.essential1{
+    margin:30px;
+}
+.col2{
+    margin: auto;
+    line-height:35px ;
+    text-align: center;
+}
+.col2 h3{
+    color:green;
+}
+.col2 h4{
+    background-color:yellow;
+    padding:2px;
+}
+.kids{
+    width:80%;
+    margin: auto;
+}
+.foot img{
+    width:100%;
+    margin-top:1px;
+    animation:head 5s linear 2s;
+}
+@keyframes head{
+    from{
+        opacity:0;
+        scale:0;
+    }
+    to{
+        opacity:1;
+        scale:1;
+    }
+}
+.footwear h2{
+    margin-top:20px;
+}
